@@ -6,12 +6,8 @@
       "sha256": "1a1dbe176bc233b499d35a57db7513f2941c99ab9759f177830c9149be99005b"
     },
     {
-      "path": ".github/workflows/validate.yml",
-      "sha256": "2dfb3ede65ee5c7ec064f31726e6a391854146d73874ac434a575864dcc2c328"
-    },
-    {
       "path": ".gitignore",
-      "sha256": "ed5da3bede5a506ea65af139f292273d78e044fa30de23b4cb1136191b643b8c"
+      "sha256": "cf237c7aff44efbe6e502e645c3e06da03a69d7bdeb43392108ef3348143417e"
     },
     {
       "path": "analysis/observed-structural-comparison.md",
@@ -67,7 +63,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "c85f2959ddeed8b3241f28a69467fcf88d4948fb328044a8350cfc06c1d13941"
+      "sha256": "73a251c7cff657ae0a2447646c91e6b2a5301e63ee49ecff7b72a1a4fd078b21"
     },
     {
       "path": "REPRODUCE.md",
